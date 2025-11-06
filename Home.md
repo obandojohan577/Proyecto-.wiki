@@ -107,7 +107,7 @@ HU-06 | Como usuario, quiero cerrar sesión para proteger mis datos personales. 
 <hr data-start="4879" data-end="4882">
 <h2 data-start="4884" data-end="4915">7 <strong data-start="4891" data-end="4915">Mockups del Proyecto</strong></h2>
 <p data-start="4917" data-end="5052">Los mockups deben incluir las <strong data-start="4947" data-end="4979">transiciones entre pantallas</strong>, realizados en herramientas como <strong data-start="5013" data-end="5051">Canva, Figma, Lucidchart o Draw.io</strong>.</p>
-<h3 data-start="5054" data-end="5095">🔁 <strong data-start="5061" data-end="5095">Flujo de navegación propuesto:</strong></h3>
+<h3 data-start="5054" data-end="5095"> <strong data-start="5061" data-end="5095">Flujo de navegación propuesto:</strong></h3>
 <ol data-start="5096" data-end="5502">
 <li data-start="5096" data-end="5143">
 <p data-start="5099" data-end="5143"><strong data-start="5099" data-end="5120">Pantalla de Login</strong> → botón “Ingresar” →</p>
